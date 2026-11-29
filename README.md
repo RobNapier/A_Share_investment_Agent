@@ -909,3 +909,10 @@ Thanks to all people who contributed to this project!
 [![Contributors](https://contrib.rocks/image?repo=RobNapier/A_Share_investment_Agent)](https://github.com/RobNapier/A_Share_investment_Agent/graphs/contributors)
 ## 📄 License
 MIT
+
+
+## Contributors
+Huge thanks to everyone who contributed code, docs or ideas!
+[![Contributors](https://contrib.rocks/image?repo=RobNapier/A_Share_investment_Agent)](https://github.com/RobNapier/A_Share_investment_Agent/graphs/contributors)
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
