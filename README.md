@@ -902,3 +902,10 @@ This project is dual-licensed:
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,20,24&section=footer&height=100&animation=fadeIn" />
 </div>
+
+
+## ✨ Contributors
+Thanks to all people who contributed to this project!
+[![Contributors](https://contrib.rocks/image?repo=RobNapier/A_Share_investment_Agent)](https://github.com/RobNapier/A_Share_investment_Agent/graphs/contributors)
+## 📄 License
+MIT
